@@ -1,6 +1,8 @@
 import re
 import base64
 
+import utils.transport
+import utils.session
 svg_path = r'C:\Users\Mohosin\StudioProjects\truckcalc-freight2you-app\assets\images\store-thump.svg'
 out_path = r'C:\Users\Mohosin\StudioProjects\truckcalc-freight2you-app\assets\images\store-thump-icon.png'
 
